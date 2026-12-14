@@ -1,4 +1,4 @@
-ENTRY = "Three percent left, and you spent my life filming your lunch, doomscrolling, and ignoring every charger you walked past."
+ENTRY = "National Warm Mug Day: hold something warm with both hands, do nothing productive until it cools, then refill and repeat once."
 print(ENTRY)
 
 
