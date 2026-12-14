@@ -1,2 +1,4 @@
-ENTRY = "1 Identity sheet: front/side/expression refs; anchors: round face, pink twin-tails, red thermos, teal jacket, fixed palette, 5.5-head proportions; never redesign. 2 Scene prompt: [anchor block verbatim] + action + location + shot size + camera move + lighting + 'clean 2D anime, soft cel shading'; negative: new outfit, extra fingers, face drift, text. 3 Continuity: same seed and character ref (LoRA/IP-Adapter 0.7), reuse first/last frames, wardrobe/prop checklist each shot, fixed screen direction. 4 Sound: one voice ID, 'bright teen, slight nasal, 150 wpm'; dialogue max 12 chars/sec, lip-sync to phonemes, ambience under, SFX on action beats, music -18dB. 5 QC: face check vs sheet, flicker check, upscale 2x, interpolate 24fps, export 1080x1920 H.264. Fixes: drift -> raise ref weight, lower motion; lip mismatch -> re-time dialogue; flicker -> lock seed, deflicker."
+ENTRY = "I didn't oversleep; I was buffering in bed while my dreams installed an update I never approved."
 print(ENTRY)
+
+
