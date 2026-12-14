@@ -1,4 +1,4 @@
-ENTRY = "I rang at seven, you negotiated like a hostage negotiator, so I took the snooze deal and went back to sleep too."
+ENTRY = "Three percent left, and you spent my life filming your lunch, doomscrolling, and ignoring every charger you walked past."
 print(ENTRY)
 
 
