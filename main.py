@@ -1,4 +1,4 @@
-ENTRY = "I rewrote main on Friday to give everyone's commits a fresh start; history is just a suggestion with witnesses."
+ENTRY = "Life with an AI: I say 'remind me later,' it asks 'when?' and suddenly I'm the one being managed."
 print(ENTRY)
 
 
